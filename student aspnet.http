@@ -1,0 +1,6 @@
+@student_aspnet_HostAddress = http://localhost:5140
+
+GET {{student_aspnet_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
